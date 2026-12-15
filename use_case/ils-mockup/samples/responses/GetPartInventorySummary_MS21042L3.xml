@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <GetPartInventorySummaryResponse xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://namespace.ilsmart.com/v1">
+      <Body>
+        <Faults />
+        <PartInventorySummaryResults>
+          <PartInventorySummaryResult>
+            <ARQuantity>0</ARQuantity>
+            <AltPartNumber></AltPartNumber>
+            <Description>NUT, SELF-LOCKING</Description>
+            <NEQuantity>6750</NEQuantity>
+            <NSQuantity>40</NSQuantity>
+            <OHQuantity>0</OHQuantity>
+            <PartNumber>MS21042L3</PartNumber>
+            <SVQuantity>0</SVQuantity>
+          </PartInventorySummaryResult>
+          <PartInventorySummaryResult>
+            <ARQuantity>0</ARQuantity>
+            <AltPartNumber></AltPartNumber>
+            <Description>NUT-SELF LOCKING</Description>
+            <NEQuantity>75</NEQuantity>
+            <NSQuantity>0</NSQuantity>
+            <OHQuantity>0</OHQuantity>
+            <PartNumber>MS21042L3</PartNumber>
+            <SVQuantity>0</SVQuantity>
+          </PartInventorySummaryResult>
+          <PartInventorySummaryResult>
+            <ARQuantity>0</ARQuantity>
+            <AltPartNumber></AltPartNumber>
+            <Description>NUT SELF LOCKING</Description>
+            <NEQuantity>800</NEQuantity>
+            <NSQuantity>0</NSQuantity>
+            <OHQuantity>0</OHQuantity>
+            <PartNumber>MS21042-L3</PartNumber>
+            <SVQuantity>0</SVQuantity>
+          </PartInventorySummaryResult>
+          <PartInventorySummaryResult>
+            <ARQuantity>0</ARQuantity>
+            <AltPartNumber>STOCK W/ 8130-3</AltPartNumber>
+            <Description>NUT, SELF-LOCKING</Description>
+            <NEQuantity>60</NEQuantity>
+            <NSQuantity>0</NSQuantity>
+            <OHQuantity>0</OHQuantity>
+            <PartNumber>MS21042L3</PartNumber>
+            <SVQuantity>0</SVQuantity>
+          </PartInventorySummaryResult>
+        </PartInventorySummaryResults>
+      </Body>
+    </GetPartInventorySummaryResponse>
+  </s:Body>
+</s:Envelope>

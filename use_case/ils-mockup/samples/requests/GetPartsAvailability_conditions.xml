@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="http://namespace.ilsmart.com/v1" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+  <soap:Body>
+    <v1:GetPartsAvailability>
+      <v1:ConditionCodes><arr:string>NE</arr:string></v1:ConditionCodes>
+      <v1:Location></v1:Location>
+      <v1:PartNumber>MS21042L3</v1:PartNumber>
+      <v1:Password>REPLACE_WITH_PASSWORD</v1:Password>
+      <v1:Quantity>0</v1:Quantity>
+      <v1:UseMcrlXref>false</v1:UseMcrlXref>
+      <v1:UsePmaXref>false</v1:UsePmaXref>
+      <v1:UserId>DEMO01</v1:UserId>
+    </v1:GetPartsAvailability>
+  </soap:Body>
+</soap:Envelope>
