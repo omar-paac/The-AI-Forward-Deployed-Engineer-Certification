@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <GetPartListingResponse xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://namespace.ilsmart.com/v1">
+      <Body>
+        <Faults />
+        <InventoryResults>
+          <AviationPart>
+            <AltPartNumber>MS21042L3</AltPartNumber>
+            <AviationPartDetails />
+            <Cage i:nil="true" />
+            <Category i:nil="true" />
+            <Condition>NE</Condition>
+            <ControlCode i:nil="true" />
+            <Description>NUT, SELF-LOCKING</Description>
+            <ListCode>Y</ListCode>
+            <PartNumber i:nil="true" />
+            <Price i:nil="true" />
+            <Quantity>250</Quantity>
+            <Unit>EA</Unit>
+            <Value>00000.0000</Value>
+          </AviationPart>
+        </InventoryResults>
+      </Body>
+    </GetPartListingResponse>
+  </s:Body>
+</s:Envelope>

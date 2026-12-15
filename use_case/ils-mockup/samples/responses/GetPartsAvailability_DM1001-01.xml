@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <GetPartsAvailabilityResponse xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://namespace.ilsmart.com/v1">
+      <Body>
+        <Faults />
+        <PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Overhaul and exchange units</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>8 Hotel Loop</Address1>
+                <Address2 i:nil="true" />
+                <City>Singapore</City>
+                <Country>Singapore</Country>
+                <PostalCode>819999</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F008</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Hotel Demo Rotables</Name>
+              <PartsRfqContact>
+                <CompanyId>F008</CompanyId>
+                <ContactId>700080</ContactId>
+                <Email>rfq@hotel-demo-rotables.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Harper Hotel</Name>
+                <Phone>
+                  <CountryCallingCode>65</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0180</PhoneNumber>
+                </Phone>
+                <Title>Exchange Desk</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F008</CompanyId>
+                <ContactId>700081</ContactId>
+                <Email>hayden@hotel-demo-rotables.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Hayden Hotel</Name>
+                <Phone>
+                  <CountryCallingCode>65</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0181</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </SalesContact>
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>OH</ConditionCode>
+                <Description>ACTUATOR, LINEAR</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>DM1001-01</PartEntered>
+                <PartNumber>DM1001-01</PartNumber>
+                <Quantity>2</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Overhaul and exchange units</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>8 Hotel Loop</Address1>
+                <Address2 i:nil="true" />
+                <City>Singapore</City>
+                <Country>Singapore</Country>
+                <PostalCode>819999</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F008</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Hotel Demo Rotables</Name>
+              <PartsRfqContact>
+                <CompanyId>F008</CompanyId>
+                <ContactId>700080</ContactId>
+                <Email>rfq@hotel-demo-rotables.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Harper Hotel</Name>
+                <Phone>
+                  <CountryCallingCode>65</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0180</PhoneNumber>
+                </Phone>
+                <Title>Exchange Desk</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F008</CompanyId>
+                <ContactId>700081</ContactId>
+                <Email>hayden@hotel-demo-rotables.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Hayden Hotel</Name>
+                <Phone>
+                  <CountryCallingCode>65</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0181</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </SalesContact>
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>SV</ConditionCode>
+                <Description>ACTUATOR, LINEAR</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>DM1001-01</PartEntered>
+                <PartNumber>DM1001-01</PartNumber>
+                <Quantity>1</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Call 555-0177 for AOG or email aog@bravo-demo-aviation.example.com</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>22 Bravo Lane</Address1>
+                <Address2 i:nil="true" />
+                <City>Crawley</City>
+                <Country>United Kingdom</Country>
+                <PostalCode>RH10 1AA</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F002</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Bravo Demo Aviation</Name>
+              <PartsRfqContact>
+                <CompanyId>F002</CompanyId>
+                <ContactId>700020</ContactId>
+                <Email>rfq@bravo-demo-aviation.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Blair Bravo</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0120</PhoneNumber>
+                </Phone>
+                <Title>Sales Director</Title>
+              </PartsRfqContact>
+              <SalesContact i:nil="true" />
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>AR</ConditionCode>
+                <Description>ACTUATOR, LINEAR</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>DM1001-01</PartEntered>
+                <PartNumber>DM1001-01</PartNumber>
+                <Quantity>3</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>EASA Form 1 available</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>5 Echo Plein</Address1>
+                <Address2 i:nil="true" />
+                <City>Hoofddorp</City>
+                <Country>Netherlands</Country>
+                <PostalCode>2132 AB</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F005</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Echo Demo Aero</Name>
+              <PartsRfqContact>
+                <CompanyId>F005</CompanyId>
+                <ContactId>700050</ContactId>
+                <Email>rfq@echo-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <PhoneNumber>555-0151</PhoneNumber>
+                </Fax>
+                <Name>Eli Echo</Name>
+                <Phone>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0150</PhoneNumber>
+                </Phone>
+                <Title>Inside Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F005</CompanyId>
+                <ContactId>700051</ContactId>
+                <Email>emery@echo-demo-aero.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Emery Echo</Name>
+                <Phone>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0152</PhoneNumber>
+                </Phone>
+                <Title>Commercial Manager</Title>
+              </SalesContact>
+              <SupplierCAGE>FK005</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>OH</ConditionCode>
+                <Description>ACTUATOR, LINEAR</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>DM1001-01</PartEntered>
+                <PartNumber>DM1001-01</PartNumber>
+                <Quantity>1</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo></AdditionalInfo>
+              <CompanyAddress>
+                <Address1>10 Juliet Mews</Address1>
+                <Address2 i:nil="true" />
+                <City>Bristol</City>
+                <Country>United Kingdom</Country>
+                <PostalCode>BS1 1AA</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F010</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Juliet Demo Aerospace</Name>
+              <PartsRfqContact>
+                <CompanyId>F010</CompanyId>
+                <ContactId>700100</ContactId>
+                <Email>rfq@juliet-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <PhoneNumber>555-0196</PhoneNumber>
+                </Fax>
+                <Name>Jordan Juliet</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0195</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F010</CompanyId>
+                <ContactId>700101</ContactId>
+                <Email>jules@juliet-demo-aero.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Jules Juliet</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0197</PhoneNumber>
+                </Phone>
+                <Title>Sales Director</Title>
+              </SalesContact>
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber>DM1001-01</AlternatePartNumber>
+                <ConditionCode>OH</ConditionCode>
+                <Description>ACTUATOR, LINEAR</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>DM1001-01</PartEntered>
+                <PartNumber>DM1001-02</PartNumber>
+                <Quantity>1</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+        </PartListings>
+      </Body>
+    </GetPartsAvailabilityResponse>
+  </s:Body>
+</s:Envelope>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <IsPartAvailableResponse xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://namespace.ilsmart.com/v1">
+      <Body>
+        <Faults>
+          <Fault>
+            <AdditionalInfo xmlns:d7p1="http://schemas.datacontract.org/2004/07/System.Collections.Generic" />
+            <Message>Invalid UserId or Password.</Message>
+            <Name>AuthenticationFailure</Name>
+            <Severity>Fatal</Severity>
+            <SubType></SubType>
+          </Fault>
+        </Faults>
+        <IsAvailable />
+      </Body>
+    </IsPartAvailableResponse>
+  </s:Body>
+</s:Envelope>

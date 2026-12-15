@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:v1="http://namespace.ilsmart.com/v1">
+  <soap:Body>
+    <v1:GetPartListing>
+      <v1:PartNumber>MS21042L3</v1:PartNumber>
+      <v1:Password>REPLACE_WITH_PASSWORD</v1:Password>
+      <v1:UserId>DEMO01</v1:UserId>
+    </v1:GetPartListing>
+  </soap:Body>
+</soap:Envelope>

@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Body>
+    <GetPartsAvailabilityResponse xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://namespace.ilsmart.com/v1">
+      <Body>
+        <Faults />
+        <PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Same-day shipping on stock items</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>100 Demo Way</Address1>
+                <Address2 i:nil="true" />
+                <City>Burbank</City>
+                <Country>United States</Country>
+                <PostalCode>91501</PostalCode>
+                <StateProvince>CA</StateProvince>
+              </CompanyAddress>
+              <Id>F000</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Demo Air Parts</Name>
+              <PartsRfqContact>
+                <CompanyId>F000</CompanyId>
+                <ContactId>700000</ContactId>
+                <Email>rfq@demo-air-parts.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0101</PhoneNumber>
+                </Fax>
+                <Name>Demo RFQ Desk</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0100</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F000</CompanyId>
+                <ContactId>700001</ContactId>
+                <Email>dana@demo-air-parts.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Dana Demo</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0100</PhoneNumber>
+                </Phone>
+                <Title>Sales Manager</Title>
+              </SalesContact>
+              <SupplierCAGE>FK000</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>250</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>24/7 AOG desk</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>101 Alpha Road</Address1>
+                <Address2 i:nil="true" />
+                <City>Miami</City>
+                <Country>United States</Country>
+                <PostalCode>33101</PostalCode>
+                <StateProvince>FL</StateProvince>
+              </CompanyAddress>
+              <Id>F001</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Alpha Demo Aerospace</Name>
+              <PartsRfqContact>
+                <CompanyId>F001</CompanyId>
+                <ContactId>700010</ContactId>
+                <Email>rfq@alpha-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0111</PhoneNumber>
+                </Fax>
+                <Name>Alpha RFQ Desk</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0110</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F001</CompanyId>
+                <ContactId>700011</ContactId>
+                <Email>alex@alpha-demo-aero.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Alex Alpha</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0112</PhoneNumber>
+                </Phone>
+                <Title>VP Sales</Title>
+              </SalesContact>
+              <SupplierCAGE>FK001</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>1200</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>24/7 AOG desk</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>101 Alpha Road</Address1>
+                <Address2 i:nil="true" />
+                <City>Miami</City>
+                <Country>United States</Country>
+                <PostalCode>33101</PostalCode>
+                <StateProvince>FL</StateProvince>
+              </CompanyAddress>
+              <Id>F011</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Alpha Demo Aerospace</Name>
+              <PartsRfqContact>
+                <CompanyId>F011</CompanyId>
+                <ContactId>700012</ContactId>
+                <Email>hardware@alpha-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0111</PhoneNumber>
+                </Fax>
+                <Name>Avery Alpha</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0113</PhoneNumber>
+                </Phone>
+                <Title>Hardware Sales</Title>
+              </PartsRfqContact>
+              <SalesContact i:nil="true" />
+              <SupplierCAGE>FK001</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>300</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVG</AccreditedVendorLevel>
+              <AdditionalInfo>ISO 9001 / AS9120</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>3 Charlie Street</Address1>
+                <Address2 i:nil="true" />
+                <City>Dallas</City>
+                <Country>United States</Country>
+                <PostalCode>75201</PostalCode>
+                <StateProvince>TX</StateProvince>
+              </CompanyAddress>
+              <Id>F003</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Charlie Demo Supply</Name>
+              <PartsRfqContact>
+                <CompanyId>F003</CompanyId>
+                <ContactId>700030</ContactId>
+                <Email>rfq@charlie-demo-supply.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0131</PhoneNumber>
+                </Fax>
+                <Name>Casey Charlie</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0130</PhoneNumber>
+                </Phone>
+                <Title>Account Manager</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F003</CompanyId>
+                <ContactId>700031</ContactId>
+                <Email>chris@charlie-demo-supply.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Chris Charlie</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0132</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </SalesContact>
+              <SupplierCAGE>FK003</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT-SELF LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>75</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>EASA Form 1 available</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>5 Echo Plein</Address1>
+                <Address2 i:nil="true" />
+                <City>Hoofddorp</City>
+                <Country>Netherlands</Country>
+                <PostalCode>2132 AB</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F005</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Echo Demo Aero</Name>
+              <PartsRfqContact>
+                <CompanyId>F005</CompanyId>
+                <ContactId>700050</ContactId>
+                <Email>rfq@echo-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <PhoneNumber>555-0151</PhoneNumber>
+                </Fax>
+                <Name>Eli Echo</Name>
+                <Phone>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0150</PhoneNumber>
+                </Phone>
+                <Title>Inside Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F005</CompanyId>
+                <ContactId>700051</ContactId>
+                <Email>emery@echo-demo-aero.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Emery Echo</Name>
+                <Phone>
+                  <CountryCallingCode>31</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0152</PhoneNumber>
+                </Phone>
+                <Title>Commercial Manager</Title>
+              </SalesContact>
+              <SupplierCAGE>FK005</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NS</ConditionCode>
+                <Description>NUT,  SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>40</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Standard hardware distributor. Bulk pricing</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>700 Golf Parkway</Address1>
+                <Address2 i:nil="true" />
+                <City>Wichita</City>
+                <Country>United States</Country>
+                <PostalCode>67201</PostalCode>
+                <StateProvince>KS</StateProvince>
+              </CompanyAddress>
+              <Id>F007</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Golf Demo Hardware</Name>
+              <PartsRfqContact>
+                <CompanyId>F007</CompanyId>
+                <ContactId>700070</ContactId>
+                <Email>rfq@golf-demo-hardware.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0171</PhoneNumber>
+                </Fax>
+                <Name>Golf RFQ Desk</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0170</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F007</CompanyId>
+                <ContactId>700071</ContactId>
+                <Email>gale@golf-demo-hardware.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Gale Golf</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0172</PhoneNumber>
+                </Phone>
+                <Title>Sales Manager</Title>
+              </SalesContact>
+              <SupplierCAGE>FK007</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>5000</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Standard hardware distributor. Bulk pricing</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>700 Golf Parkway</Address1>
+                <Address2 i:nil="true" />
+                <City>Wichita</City>
+                <Country>United States</Country>
+                <PostalCode>67201</PostalCode>
+                <StateProvince>KS</StateProvince>
+              </CompanyAddress>
+              <Id>F007</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Golf Demo Hardware</Name>
+              <PartsRfqContact>
+                <CompanyId>F007</CompanyId>
+                <ContactId>700070</ContactId>
+                <Email>rfq@golf-demo-hardware.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <PhoneNumber>555-0171</PhoneNumber>
+                </Fax>
+                <Name>Golf RFQ Desk</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0170</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F007</CompanyId>
+                <ContactId>700071</ContactId>
+                <Email>gale@golf-demo-hardware.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Gale Golf</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0172</PhoneNumber>
+                </Phone>
+                <Title>Sales Manager</Title>
+              </SalesContact>
+              <SupplierCAGE>FK007</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT SELF LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042-L3</PartNumber>
+                <Quantity>800</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo>Call 555-0177 for AOG or email aog@bravo-demo-aviation.example.com</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>22 Bravo Lane</Address1>
+                <Address2 i:nil="true" />
+                <City>Crawley</City>
+                <Country>United Kingdom</Country>
+                <PostalCode>RH10 1AA</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F002</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Bravo Demo Aviation</Name>
+              <PartsRfqContact>
+                <CompanyId>F002</CompanyId>
+                <ContactId>700020</ContactId>
+                <Email>rfq@bravo-demo-aviation.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Blair Bravo</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0120</PhoneNumber>
+                </Phone>
+                <Title>Sales Director</Title>
+              </PartsRfqContact>
+              <SalesContact i:nil="true" />
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>RQST</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel></AccreditedVendorLevel>
+              <AdditionalInfo>Broker. Most items M-REP</AdditionalInfo>
+              <CompanyAddress>
+                <Address1>66 Foxtrot Court</Address1>
+                <Address2 i:nil="true" />
+                <City>Phoenix</City>
+                <Country>United States</Country>
+                <PostalCode>85001</PostalCode>
+                <StateProvince>AZ</StateProvince>
+              </CompanyAddress>
+              <Id>F006</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Foxtrot Demo Parts</Name>
+              <PartsRfqContact>
+                <CompanyId>F006</CompanyId>
+                <ContactId>700060</ContactId>
+                <Email>rfq@foxtrot-demo-parts.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Frankie Foxtrot</Name>
+                <Phone>
+                  <CountryCallingCode>1</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0160</PhoneNumber>
+                </Phone>
+                <Title>Broker</Title>
+              </PartsRfqContact>
+              <SalesContact i:nil="true" />
+              <SupplierCAGE>FK006</SupplierCAGE>
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber i:nil="true" />
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>M-REP</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+          <PartListings>
+            <Company>
+              <AccreditedVendorLevel>AVP</AccreditedVendorLevel>
+              <AdditionalInfo></AdditionalInfo>
+              <CompanyAddress>
+                <Address1>10 Juliet Mews</Address1>
+                <Address2 i:nil="true" />
+                <City>Bristol</City>
+                <Country>United Kingdom</Country>
+                <PostalCode>BS1 1AA</PostalCode>
+                <StateProvince i:nil="true" />
+              </CompanyAddress>
+              <Id>F010</Id>
+              <MrosRfqContact i:nil="true" />
+              <Name>Juliet Demo Aerospace</Name>
+              <PartsRfqContact>
+                <CompanyId>F010</CompanyId>
+                <ContactId>700100</ContactId>
+                <Email>rfq@juliet-demo-aero.example.com</Email>
+                <Fax>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <PhoneNumber>555-0196</PhoneNumber>
+                </Fax>
+                <Name>Jordan Juliet</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0195</PhoneNumber>
+                </Phone>
+                <Title>Sales</Title>
+              </PartsRfqContact>
+              <SalesContact>
+                <CompanyId>F010</CompanyId>
+                <ContactId>700101</ContactId>
+                <Email>jules@juliet-demo-aero.example.com</Email>
+                <Fax i:nil="true" />
+                <Name>Jules Juliet</Name>
+                <Phone>
+                  <CountryCallingCode>44</CountryCallingCode>
+                  <Extension i:nil="true" />
+                  <PhoneNumber>555-0197</PhoneNumber>
+                </Phone>
+                <Title>Sales Director</Title>
+              </SalesContact>
+              <SupplierCAGE i:nil="true" />
+            </Company>
+            <Parts>
+              <PartSearchResult>
+                <AlternatePartNumber>STOCK W/ 8130-3</AlternatePartNumber>
+                <ConditionCode>NE</ConditionCode>
+                <Description>NUT, SELF-LOCKING</Description>
+                <IsGListing i:nil="true" />
+                <IsMListing>false</IsMListing>
+                <IsPreferredVendor>false</IsPreferredVendor>
+                <Maker></Maker>
+                <Model></Model>
+                <PartEntered>MS21042L3</PartEntered>
+                <PartNumber>MS21042L3</PartNumber>
+                <Quantity>60</Quantity>
+                <SearchPartId>01</SearchPartId>
+              </PartSearchResult>
+            </Parts>
+          </PartListings>
+        </PartListings>
+      </Body>
+    </GetPartsAvailabilityResponse>
+  </s:Body>
+</s:Envelope>
